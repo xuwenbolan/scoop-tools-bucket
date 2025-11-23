@@ -13,7 +13,9 @@
     "bin": [
         "synclink.exe"
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "ukiyo-dev/SyncLink"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
