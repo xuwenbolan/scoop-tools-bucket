@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "description": "Cross-device file transfer and clipboard sync",
+    "homepage": "https://github.com/xuwenbolan/Lightning",
+    "license": "MIT",
+    "notes": [
+        "Turn off automatic update downloads in Lightning settings and use 'scoop update lightning' to upgrade.",
+        "Quit Lightning from the system tray before upgrading or uninstalling.",
+        "Before uninstalling, remove the Explorer context menu entry and disable launch at login in Lightning settings if enabled."
+    ],
+    "suggest": {
+        "Microsoft Edge WebView2": "extras/webview2"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/xuwenbolan/Lightning/releases/download/v0.2.0/Lightning_0.2.0_x64-setup.exe#/dl.7z",
+            "hash": "0b1ef76fcd259a40e063d49b418d322ef71a4445b703b129ccbe70690d270544"
+        }
+    },
+    "post_install": "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "shortcuts": [
+        [
+            "lightning-desktop.exe",
+            "Lightning"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/xuwenbolan/Lightning/releases/download/v$version/Lightning_$version_x64-setup.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}

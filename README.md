@@ -18,6 +18,12 @@ For example:
 scoop install synclink
 ```
 
+To install [Lightning](https://github.com/xuwenbolan/Lightning) on Windows 11 x64:
+
+```powershell
+scoop install scoop-tools/lightning
+```
+
 ## 📂 Manifest Format
 
 All manifest files are stored in the `bucket/` folder. Each file is a JSON that describes the app, similar to this:
